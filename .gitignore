@@ -1,0 +1,16 @@
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+__pycache__/
+wandb/
+hateDatasetUncensoredContext_tmp/
+llama3hateDatasetUncensoredContext/
+
+*.zip
+*.DS_STORE
+model/*
+*.csv
+*.json
+*.tsv
+
+data/processed/*
+train_hf.py

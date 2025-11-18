@@ -1,0 +1,48 @@
+# SPDX-FileCopyrightText: Copyright © 2025 Idiap Research Institute <contact@idiap.ch>
+#
+# SPDX-License-Identifier: Apache 2.0
+#
+
+[project]
+name = "implicit-hsd"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.7.0",
+    "bitsandbytes>=0.46.0",
+    "datasets>=3.6.0",
+    "einops>=0.8.1",
+    "emoji>=2.14.1",
+    "evaluate>=0.4.3",
+    "nlpaug>=1.1.11",
+    "nltk>=3.9.1",
+    "peft>=0.15.2",
+    "pip>=25.2",
+    "requests>=2.32.4",
+    "scikit-learn>=1.7.0",
+    "sentencepiece>=0.2.0",
+    "torch>=2.7.1",
+    "transformers==4.45.2",
+    "wandb>=0.20.1",
+]
+
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu126", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchvision = [
+  { index = "pytorch-cu126", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30.1",
+]
